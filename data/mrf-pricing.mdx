@@ -1,43 +1,65 @@
 ---
-title: "Trekton MRF Pricing Data Ingestion and Coverage"
+title: "MRF pricing: where Trekton's commercial rates come from"
 sidebarTitle: "MRF Pricing"
-description: "Learn how Trekton ingests Machine-Readable Files under the Transparency in Coverage rule, normalizes negotiated rates by CPT/HCPCS, NPI, and TIN, and refreshes data monthly."
+description: "Trekton shows the negotiated rates that health plans publish. The data comes through Serif Health. See what the data holds and how often it updates."
 ---
 
-Trekton ingests Machine-Readable Files (MRFs) posted by health plans under the federal Transparency in Coverage rule so you can query negotiated rates without downloading multi-gigabyte JSON files yourself. This page explains what MRF data Trekton collects, how it is normalized, and how often it refreshes.
+Trekton shows you negotiated rates: the prices health plans have agreed to pay providers. This page tells you what that data is, where it comes from, and how often it updates.
+
+<Note>
+  Trekton does not ingest this data directly. It comes through Serif Health.
+</Note>
 
 ## What is an MRF
 
-Machine-Readable Files are large JSON files that health plans must publish monthly. Each file contains negotiated rates between a payer and in-network providers for specific procedures. Trekton parses these files and makes the data searchable in the platform.
+MRF means Machine-Readable File. A federal rule, Transparency in Coverage, makes health plans publish these files. Each file lists the prices a health plan has agreed with providers.
 
-An MRF typically includes:
+A file holds:
 
-- **Negotiated rates** by procedure code (CPT/HCPCS)
-- **Provider identifiers** (NPI and TIN)
-- **Place of service** and billing modifiers where applicable
-- **Payer and plan identifiers**
+<CardGroup cols={2}>
+  <Card title="Negotiated rates" icon="dollar-sign">
+    The agreed price for each billing code. Most are CPT or HCPCS codes.
+  </Card>
+  <Card title="Providers" icon="user-doctor">
+    The providers the price applies to, by NPI and tax ID (TIN).
+  </Card>
+  <Card title="Place of service" icon="hospital">
+    Where the care happens, with billing modifiers where they apply.
+  </Card>
+  <Card title="Payer and plan" icon="id-card">
+    Which health plan the price belongs to.
+  </Card>
+</CardGroup>
 
-## What Trekton ingests
+## Where the rates come from
 
-Trekton collects MRFs from national and regional commercial payers. After ingestion, Trekton normalizes the data to create a consistent queryable dataset.
+**Health plans** → **Serif Health** → **Trekton** → **You**
 
-Normalization steps include:
-
-- **Deduplication**: removing duplicate rate entries across overlapping files
-- **Code standardization**: ensuring CPT and HCPCS codes use consistent formatting
-- **Provider linkage**: mapping NPI and TIN values to Trekton's facility and provider index
-- **Rate validation**: flagging malformed or missing rate records
+<Steps>
+  <Step title="Health plans publish their rates">
+    Health plans post their MRFs, as the federal rule requires.
+  </Step>
+  <Step title="The data comes through Serif Health">
+    Trekton does not ingest the files directly. The rate data reaches Trekton through Serif Health.
+  </Step>
+  <Step title="You search it in Trekton">
+    Pick a payer and type up to ten procedure codes. You can also pick a state.
+  </Step>
+</Steps>
 
 ## Refresh cadence
 
-MRF data refreshes monthly as payers publish new files under the Transparency in Coverage rule. Trekton begins ingestion after files are published and aims to make updated data available within a short processing window.
-
-<Note>
-  MRFs can be hundreds of gigabytes in size. Trekton handles the full download, parsing, and normalization pipeline so you do not need to manage large JSON files on your own infrastructure.
-</Note>
+Health plans publish new files each month. Trekton's commercial rates update monthly.
 
 ## Coverage scope
 
-Trekton's MRF coverage includes negotiated rate data from commercial health plans across major markets. Coverage spans inpatient, outpatient, and professional services where payers disclose rates in their posted files.
+| Question | Answer |
+| --- | --- |
+| Who publishes the rates? | Commercial health plans |
+| How often? | Monthly |
+| Which payers? | National plans and plans in each state |
+| Which codes? | Mostly behavioral health: mental health, substance use treatment, therapy, and applied behavior analysis. Also office visits, tests, labs, and some facility and hospital stay codes. |
 
-If you need details on which payers are currently supported, see the [Payers](/data/payers) page. For facility-level data, see [Facilities](/data/facilities).
+Not every payer has a rate for every code.
+
+To see which payers are covered, go to [Payers](/data/payers). For facility data, go to [Facilities](/data/facilities).

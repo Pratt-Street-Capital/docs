@@ -4,15 +4,15 @@ sidebarTitle: "Key Concepts"
 description: "Learn the core terminology behind Trekton's data: MRFs, negotiated rates, allowed amounts, NPI, TIN, CPT/HCPCS codes, and facility types."
 ---
 
-Trekton surfaces healthcare pricing and supply data drawn from payer Machine-Readable Files, commercial rate datasets, and facility registries. This page defines the terms you will encounter across the dashboard so you can interpret results accurately.
+Trekton shows healthcare pricing and supply data from payer Machine-Readable Files, commercial rate datasets, and facility registries. This page defines the terms you will encounter across the dashboard so you can interpret results accurately.
 
 ## MRF (Machine-Readable File)
 
-A large JSON file that health plans post monthly under the federal Transparency in Coverage rule. MRFs contain negotiated rates and allowed amounts by procedure code, provider, and facility. Trekton ingests and normalizes these files so you can query them without parsing gigabytes of JSON.
+A large JSON file that health plans post monthly under the federal Transparency in Coverage rule. MRFs contain negotiated rates and allowed amounts by procedure code, provider, and facility. Trekton does not ingest these files directly. The data comes through Serif Health. In Trekton, you can search the rates without opening the files.
 
 ## Negotiated Rate
 
-The contracted amount a payer agrees to pay a provider for a specific service. This is distinct from the billed charge or the amount the patient pays. Trekton extracts negotiated rates from MRFs and payer rate files so you can compare them across networks.
+The contracted amount a payer agrees to pay a provider for a specific service. This is distinct from the billed charge or the amount the patient pays. Trekton shows negotiated rates from MRFs and payer rate files so you can compare them across networks.
 
 ## Allowed Amount
 
@@ -20,7 +20,7 @@ The maximum dollar amount a payer will reimburse for a covered service, which ma
 
 ## In-Network Rate
 
-A negotiated rate that applies when a member receives care from a provider or facility that participates in the payer's network. Trekton organizes in-network rates by NPI, TIN, and facility so you can benchmark within a specific network.
+A negotiated rate that applies when a member receives care from a provider or facility that participates in the payer's network. Trekton shows in-network rates provider by provider, so you can compare rates within one network.
 
 ## NPI (National Provider Identifier)
 
@@ -28,15 +28,15 @@ A unique 10-digit number assigned by the Centers for Medicare and Medicaid Servi
 
 ## TIN (Tax Identification Number)
 
-The federal tax ID for a provider organization or billing entity. A single TIN may cover multiple NPIs and facilities, so Trekton surfaces TIN-level aggregations when you want to analyze rates across an entire organization.
+The federal tax ID for a provider organization or billing entity. A single TIN may cover multiple NPIs and facilities, so it can stand for a whole organization.
 
 ## CPT/HCPCS codes
 
-Standardized procedure codes used to bill healthcare services. CPT (Current Procedural Terminology) codes cover physician and outpatient services, while HCPCS (Healthcare Common Procedure Coding System) codes include supplies, drugs, and additional services. Trekton indexes rates by CPT and HCPCS so you can query specific procedures.
+Standardized procedure codes used to bill healthcare services. CPT (Current Procedural Terminology) codes cover physician and outpatient services, while HCPCS (Healthcare Common Procedure Coding System) codes include supplies, drugs, and additional services. Trekton lets you search rates by CPT and HCPCS so you can look up specific procedures.
 
 ## Payer
 
-A health plan or insurer that negotiates rates with providers and publishes MRF data. Trekton covers commercial payers and aggregates their rate files so you can compare networks without downloading files from each payer separately.
+A health plan or insurer that negotiates rates with providers and publishes MRF data. Trekton covers commercial payers so you can compare networks in one place.
 
 ## Facility Type
 

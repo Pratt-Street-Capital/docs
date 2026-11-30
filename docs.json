@@ -3,9 +3,9 @@
   "name": "Trekton",
   "theme": "aspen",
   "colors": {
-    "primary": "#ef7025",
-    "light": "#eec9bc",
-    "dark": "#4fa1ab"
+    "primary": "#2f4fd8",
+    "light": "#8a9dff",
+    "dark": "#2f4fd8"
   },
   "favicon": "/favicon.svg",
   "navigation": {
@@ -46,7 +46,7 @@
     "primary": {
       "type": "button",
       "label": "Contact Us",
-      "href": "https://walker.health/contact-us/"
+      "href": "https://app.trektonhealth.com/"
     }
   }
 }
