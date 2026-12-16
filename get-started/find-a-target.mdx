@@ -1,0 +1,132 @@
+---
+title: "Find a target"
+sidebarTitle: "Find a target"
+description: "Pick the kinds of facility you want, set what a good spot must have, and see the places to build and the facilities already open that meet it all, on the map and in a list."
+---
+
+Find a target answers one question: where should I look? You say what kind of facility you care about and what a good spot has. Trekton returns two sets of results that meet every criterion you set:
+
+- **Places to build**: areas where people live, measured from the middle of the area. A place to build is not a parcel for sale.
+- **Facilities already open**: real facilities of the kinds you picked.
+
+Both appear on the map and in a list, so you can compare an open facility with a place that has not been built on yet.
+
+## Search in five steps
+
+<Steps>
+  <Step title="Pick one or more kinds of facility">
+    The first screen asks what kind of facility you want. Every kind Trekton holds is there, in groups. Open a group, press a kind to add it, and press it again to take it away. You can pick kinds from different groups in one search. To find a kind by name, type in the box above the list.
+  </Step>
+  <Step title="Choose where to look">
+    Type a place in the place box, or leave it as anywhere in the U.S. You can add more than one place. See [Places](#places) below.
+  </Step>
+  <Step title="Set your criteria">
+    Each criterion is a tile with a starting number. The starting number is what is typical for the place you chose, and it follows the place when you change it. Change any number to set your own. Press **Add a criterion** to ask for more.
+  </Step>
+  <Step title="Read the results">
+    The results update as you change the search. See [Reading the results](#reading-the-results).
+  </Step>
+  <Step title="Open a result or save it">
+    Press a row to open it. Press its save mark to keep it. See [Opening a result](#opening-a-result) and [Saving](#saving).
+  </Step>
+</Steps>
+
+## Criteria
+
+A result has to meet all of your criteria. Press **Add a criterion** and search or browse the list, which is grouped by topic.
+
+| Topic | What you can ask |
+| --- | --- |
+| People | How many people live nearby, how many are expected in five years, and how many are of a given age |
+| Money | Income, such as household income and income per resident |
+| Homes | Home values and rent |
+| Work and school | Work and schooling |
+| Facilities nearby | How many facilities of a kind are near the result |
+| The facility itself | Details of a facility that is already open |
+| Services payers pay for | What payers pay for a service. See [Rates](#rates) |
+
+Growth is in the list too: ask for places where the number of people is expected to grow.
+
+Each tile shows where your number sits against the places in your search, so you can see how many places a number keeps and how many it drops. A tile can also tell you how many more places you would see without it.
+
+<Note>
+  Some criteria only a facility already open can have, such as a rate. Places to build are judged on the rest.
+</Note>
+
+### Facilities nearby
+
+This criterion counts facilities of a kind within a distance of the result. You choose the kind, the number, and the distance. The distance can be anything from 0.5 to 50 miles. Use it to look for places with no competitor close by.
+
+One search holds a limited number of criteria. When the list is full, remove one to add another.
+
+## Rates
+
+Rate criteria use what payers pay for a service. They cover commercial payers and Medicaid. Our data partner supplies the commercial rates, and Medicaid rates come from each state.
+
+When you add a rate criterion you choose:
+
+1. **The service.** Pick a service family, or search by words or by billing code.
+2. **The payers.** Pick one payer or several.
+3. **How the payers combine.** Choose **every one** if all the payers you picked must meet the number, or **any one** if a single payer is enough.
+4. **The modifier**, when the service has one. A modifier changes what the code means, and the rate can change with it. Choose **None** for the code on its own.
+5. **The number.** Set the amount you need the rate to be above or below.
+
+Medicaid sets one rate for each state, so a Medicaid tile shows that state's rate.
+
+<Warning>
+  A payer may have no rate on file for a service in a state. The results tell you when a payer is left out for that reason, and the list is what meets the rest.
+</Warning>
+
+## Places
+
+Search anywhere in the U.S., or narrow the search to one or more places. A place can be:
+
+- a state
+- a county
+- a city
+- a ZIP code
+- a metro area
+- the area on the map now
+- a circle around a point you press on the map, with a radius from 0.5 to 50 miles
+
+Add as many places as you like. They work together, so a search can cover Texas and Ohio at once. Starting numbers follow the places you choose.
+
+## Reading the results
+
+The top line counts how many places to build and how many facilities are already open. Press either count to go to its part of the list. The line also says how many states and counties the results cover.
+
+- Places that share a name are grouped into one row, so a city is not listed again for each part of it.
+- Each row shows the figures you asked for. Press a column heading to sort by it.
+- When a result is a place to build, its row says which place it is near.
+
+### When nothing matches
+
+Find a target does not leave you with an empty screen. It shows the closest places, and it says what to ease. It can tell you that easing one number brings results, or that two have to be eased together. Press **Use it** to ease that number, or **Use both** to ease two.
+
+If our figures do not cover a place yet, the results say so, and the list is what we hold in the other places.
+
+## Opening a result
+
+Press a row to open it. The map shows the ground of the result in 3D, with the people who live there standing on it, and the figures you asked for. Below it, one panel holds four tabs:
+
+- **Overview**, for a facility already open
+- **Demographics**, for who lives around it
+- **Supply**, for the facilities nearby
+- **Pricing**, for what payers pay in the state
+
+Use the arrows to go to the next result or the one before it. Press the back row at the top to return to your list, with your search as you left it.
+
+## Saving
+
+You can save both searches and places.
+
+- Press **Save this search** and give it a name. Saved searches are listed on the first screen, and opening one restores its kinds, places and criteria.
+- Press the save mark on a row to save that place or facility. Saved places are listed on the first screen too.
+
+Only the person who saved something, or an owner, can take it out.
+
+<Tip>
+  Press **Start over** to clear the search. For a few moments afterward, **Undo** puts the whole search back.
+</Tip>
+
+For the data behind the criteria, see [Facilities](/data/facilities), [Payers](/data/payers) and [MRF Pricing](/data/mrf-pricing).
